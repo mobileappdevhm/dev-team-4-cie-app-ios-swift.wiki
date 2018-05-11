@@ -8,11 +8,11 @@
 
 Prototype: https://www.figma.com/file/LIvZQnfyBeJ4f9J6j4LV4Z/CiE-App?node-id=75%3A260
 Hex to RGB Converter https://www.webpagefx.com/web-design/hex-to-rgb/
-
+***
 # Icons: 
 * https://material.io/tools/icons/?style=baseline
-
+***
 # Fonts:
 Not set yet
-
-Yes these were stolen from dev-team-1 ...but well this is github and it wasn't private...also its correct.
+***
+### Yes these were stolen from dev-team-1 ...but well this is github and it wasn't private...also its correct.
