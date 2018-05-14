@@ -2,9 +2,18 @@
 
 | Issue Title   | Issue Description| Approved |
 | ------------- |:----------------:| --------:|
-| |  | |
-| |  | |
-| |  | |
+| List Data-Storage | Add a Lecture-List data-container to the CoursesViewModel class | |
+| Create Lecture class| Create a model class for Lectures and implement skeleton of values needed in it. | |
+| Create a Search Service class | Create a search engine that can be used to browse through the catalog of Lectures | |
+| Map Storage | Investigate the proper way to handle maps in iOS and create a ticket for this task | |
+| Import the ReactiveX framework | For updating and dynamic fetching of data RxSwift could be an option import it | |
+| Come up with an Update design| Design a infrastructure that fetches dynamic data from the fetching mechanism for the API  | |
+| Create a user model class | store users preferences and data in a model class...therefore create the class here | |
+| Find out how to Store data on iOS|Investigate how to store values longer than the applications livecycle on iOS | |
+| Create a shoppingcart model class |store current user chosen values in it | |
+| Create a user model class |  ja class repesenting the user| |
+| Create userStatsService| Create a Service that calculates and requests previous or needed Ects, CiE Points...  | |
+
 ***
 ## User Interface
 
