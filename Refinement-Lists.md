@@ -11,7 +11,7 @@
 | Create a user model class | store users preferences and data in a model class...therefore create the class here | |
 | Find out how to Store data on iOS|Investigate how to store values longer than the applications livecycle on iOS | |
 | Create a shoppingcart model class |store current user chosen values in it | |
-| Create a user model class |  ja class repesenting the user| |
+| Create a user model class |  a class repesenting the user| |
 | Create userStatsService| Create a Service that calculates and requests previous or needed Ects, CiE Points...  | |
 
 ***
