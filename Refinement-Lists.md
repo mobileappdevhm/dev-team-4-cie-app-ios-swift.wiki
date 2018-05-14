@@ -21,9 +21,10 @@
 
 | Issue Title   | Issue Description| Approved |
 | ------------- |:----------------:| --------:|
-| |  | |
-| |  | |
-| |  | |
+| Bookmark courses | Ability to bookmark courses and have a list of all the bookmarked courses  | |
+| View description of classes | See all details (time, place, lecturer, state(open or closed)) of a class | |
+| Shopping cart | Ability to get a shopping cart with all chosen courses for the semester checked for failures or time overlap etc. | |
+| Keep track of accumulated credits | overview about the earned credits and certification warning (not enougt credits) |
 ***
 ## API
 
