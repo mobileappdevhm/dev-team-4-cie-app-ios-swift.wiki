@@ -30,10 +30,10 @@
 
 | Issue Title   | Issue Description| Approved |
 | ------------- |:----------------:| --------:|
-| Bookmark courses | Ability to bookmark courses and have a list of all the bookmarked courses  | |
-| View description of classes | See all details (time, place, lecturer, state(open or closed)) of a class | |
-| Shopping cart | Ability to get a shopping cart with all chosen courses for the semester checked for failures or time overlap etc. | |
-| Keep track of accumulated credits | overview about the earned credits and certification warning (not enougt credits) |
+| Bookmark courses | Create a bookmarkicon. With short click on the icon the Wishlist appears and the user can delete an manage the courses   | |
+| View description of courses| See all important details with a click on the course-item (in popupwindow or or in a expandable list) | |
+| Shopping cart | location for the finally selected courses with manual export function (how to subscribe on primus step by step) | |
+| Keep track of accumulated credits | overview in the cart about the earned credits and certification warning (not enougt credits!) |
 ***
 ## API
 
