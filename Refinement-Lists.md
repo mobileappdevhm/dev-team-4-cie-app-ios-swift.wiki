@@ -46,3 +46,10 @@
 |View courses enrolled in previous semesters | Investigate if the API of Nine exposes previously taken courses | |
 |Scroll list of courses | Investigate if the API of Nine has a update Call for all or specified courses of the current Semester | |
 ***
+
+***
+# Last Minute Issues
+
+| Epic | Issue Title   | Issue Description| Approved |
+| ---- |:-------------:|:----------------:| --------:|
+|      |               |                  |          |
