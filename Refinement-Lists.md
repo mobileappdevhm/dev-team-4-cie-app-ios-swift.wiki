@@ -21,10 +21,11 @@
 | ------------- |:----------------:| --------:|
 | Convert UIDesign into typical iOS Design|Check following Link: [UIDesign](https://www.figma.com/file/LIvZQnfyBeJ4f9J6j4LV4Z/CiE-App) and change into typical iOS Design using the iOS icons| |
 |Implement CoursesViewModel|Implement a list of the courses, implement divider to divide the courses, implement ScrollBar to scroll through courses, be able to click on details for courses -> implement a contact button and a heart to add it to the favorites, be able to add courses to the favorites(hearts)| |
-|Implement MapViewModel |Implement clickable Maps (zoom in and out), implement a line for google maps navigation, implement a line for MVV navigation| |
-|Implement TimeTableViewModel|Implement a list for the timetable, implement a ScrollBar, implement dividers, implement an export button for exporting the timetable to iCal, pdf, etc.||
-|Implement FavoritesViewModel|Implement a list of chosen courses, implement a ScrollBar, be able to unclick the hearts, implement a button for submitting chosen courses||
-|Implement SettingsViewModel|Implement a login/logout button, implement an expandable list of taken courses, implement an expandable list of results(correct or failed)||
+|Implement MapViewController |Implement clickable Maps (zoom in and out), implement a line for google maps navigation, implement a line for MVV navigation| |
+|Implement TimeTableViewController|Implement a list for the timetable, implement a ScrollBar, implement dividers, implement an export button for exporting the timetable to iCal, pdf, etc.||
+|Implement FavoritesViewController|Implement a list of chosen courses, implement a ScrollBar, be able to unclick the hearts, implement a button for submitting chosen courses||
+|Implement SettingsViewController|Implement a login/logout button, implement an expandable list of taken courses, implement an expandable list of results(correct or failed)||
+|Create a AlertController or Factory | Decide if we either need a factory for multiple alerts or just a AlertController to adjust look and feel....Suggestion: play around with the native alert as well we could go for an all native look.||
 ***
 ## Usability / Flow
 
