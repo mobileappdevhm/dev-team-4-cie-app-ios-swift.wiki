@@ -26,6 +26,9 @@
 |Implement FavoritesViewController|Implement a list of chosen courses, implement a ScrollBar, be able to unclick the hearts, implement a button for submitting chosen courses||`TRUE` |
 |Implement SettingsViewController|Implement a login/logout button, implement an expandable list of taken courses, implement an expandable list of results(correct or failed)||`TRUE` |
 |Create a AlertController or Factory | Decide if we either need a factory for multiple alerts or just a AlertController to adjust look and feel....Suggestion: play around with the native alert as well we could go for an all native look.||`TRUE` |
+
+Our issues are based on this information, but it is not up to date anymore.
+
 ***
 ## Usability / Flow
 
