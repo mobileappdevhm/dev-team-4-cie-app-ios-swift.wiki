@@ -12,6 +12,6 @@ Please consider these rules and when reviewing take them as orientation.
 
 ### Submitting favourites
 - Do not annoy or interrupt the user by checking all states constantly
-- Do provide the user basic information about ETCs and CiE Certificate Progress in the FavouritesView
+- Do provide the user basic information about ECTs and CiE Certificate Progress in the FavouritesView
 - Do check and display a Status of the to be submitted Lectures to the User which he has to confirm
 - Do give the user a way to check for time-conflicts without pressing the submit button
