@@ -2,6 +2,10 @@
 Here you will find documentation and helpful information.
 Have a look at our ideas and goals of the CiE app!
 
+[Motivation](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Motivation)
+
+
+
 ***
 ### Most important Links:
 * [Main CiE App Wiki](https://github.com/mobileappdevhm/CiEApp/wiki)
