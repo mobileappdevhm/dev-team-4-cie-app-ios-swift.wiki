@@ -1,5 +1,6 @@
 ## Welcome to the iOS-CiE wiki!
 Here you will find documentation and helpful information.
+Have a look at our ideas and goals of the CiE app!
 
 ***
 ### Most important Links:
