@@ -5,6 +5,7 @@ Have a look at our ideas and goals of the CiE app!
 ## List of contents:
 * [Motivation](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Motivation)
 * [Architecture](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Architecture)
+* [Releasev1.0](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Releasev1.0)
 
 
 ***
