@@ -9,7 +9,7 @@ Our Features:
 
    - clear and significant Documentation 
 
-* Main Issues:
+* [Main Issues](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/MainIssues):
   
    - First screen
 
