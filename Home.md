@@ -7,6 +7,7 @@ Have a look at our ideas and goals of the CiE app!
 * [Architecture](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Architecture)
 * [Releasev1.0](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Releasev1.0)
 * [Releasev2.0](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Releasev2.0)
+* [Releasev3.0](https://github.com/mobileappdevhm/dev-team-4-cie-app-ios-swift/wiki/Releasev3.0)
 
 
 ***
