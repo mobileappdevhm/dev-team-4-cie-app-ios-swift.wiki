@@ -8,5 +8,6 @@ Our Features/aims:
   - To achieve all of our aims, we changed and added some implementation.
 
 * Issues & Difficulties:
-  - Despite the importance, from a functional point of this kind of app, which is not achieved in every single detail- actually it does the main issues which we have expected — our app could still works perfectly well without any optional things.
+  - some extensive last minute changes. We had some minor communication issues where issues on the github    weren't explained in great enough detail
+
 
